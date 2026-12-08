@@ -501,7 +501,7 @@ export function ComplaintsClient({
         r.createdAt.slice(0, 10),
       ]),
       styles: { fontSize: 8 },
-      headStyles: { fillColor: [15, 42, 74] },
+      headStyles: { fillColor: [122, 31, 61] },
     });
     doc.save(`complaints-report-${new Date().toISOString().slice(0, 10)}.pdf`);
   }
@@ -895,7 +895,7 @@ export function ComplaintsClient({
                             </div>
                             <div className="h-2.5 w-full rounded-full bg-muted overflow-hidden">
                               <div
-                                className="h-full rounded-full bg-[var(--chart-navy)]"
+                                className="h-full rounded-full bg-[var(--chart-primary)]"
                                 style={{ width: `${pct}%` }}
                               />
                             </div>
@@ -936,7 +936,7 @@ export function ComplaintsClient({
                             </div>
                             <div className="h-2.5 w-full rounded-full bg-muted overflow-hidden">
                               <div
-                                className="h-full rounded-full bg-[var(--chart-teal)]"
+                                className="h-full rounded-full bg-[var(--chart-accent)]"
                                 style={{ width: `${pct}%` }}
                               />
                             </div>

@@ -327,7 +327,7 @@ export default function LatecomersPage() {
         r.reason ?? "-",
       ]),
       styles: { fontSize: 8 },
-      headStyles: { fillColor: [15, 42, 74] },
+      headStyles: { fillColor: [122, 31, 61] },
     });
     doc.save(`campusone-latecomers-${data?.today ?? "report"}.pdf`);
     toast.success("Downloaded PDF report");
@@ -879,7 +879,7 @@ export default function LatecomersPage() {
                       <XAxis dataKey="department" tick={{ fontSize: 11 }} />
                       <YAxis allowDecimals={false} />
                       <Tooltip />
-                      <Bar dataKey="count" fill="var(--chart-navy)" radius={[6, 6, 0, 0]} />
+                      <Bar dataKey="count" fill="var(--chart-primary)" radius={[6, 6, 0, 0]} />
                     </BarChart>
                   </ResponsiveContainer>
                 )}
@@ -905,7 +905,7 @@ export default function LatecomersPage() {
                       <Line
                         type="monotone"
                         dataKey="count"
-                        stroke="var(--chart-teal)"
+                        stroke="var(--chart-accent)"
                         strokeWidth={2.5}
                       />
                     </LineChart>
@@ -930,7 +930,7 @@ export default function LatecomersPage() {
                       <XAxis dataKey="hour" tick={{ fontSize: 11 }} />
                       <YAxis allowDecimals={false} />
                       <Tooltip />
-                      <Bar dataKey="count" fill="var(--chart-amber)" radius={[6, 6, 0, 0]} />
+                      <Bar dataKey="count" fill="var(--chart-slate)" radius={[6, 6, 0, 0]} />
                     </BarChart>
                   </ResponsiveContainer>
                 )}

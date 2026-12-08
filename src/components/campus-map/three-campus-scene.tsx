@@ -195,7 +195,7 @@ export function ThreeCampusScene({
     const height = Math.max(380, container.clientHeight);
 
     const scene = new THREE.Scene();
-    scene.background = new THREE.Color(isDark ? 0x0b1220 : 0xeff3f8);
+    scene.background = new THREE.Color(isDark ? 0x151012 : 0xfaf7f5);
     sceneRef.current = scene;
 
     const camera = new THREE.PerspectiveCamera(42, width / height, 0.1, 240);
@@ -258,7 +258,7 @@ export function ThreeCampusScene({
     const ground = new THREE.Mesh(
       new THREE.PlaneGeometry(54, 44),
       new THREE.MeshStandardMaterial({
-        color: isDark ? 0x111b2e : 0xdbe5ef,
+        color: isDark ? 0x1f181b : 0xefe8e4,
         roughness: 0.95,
       })
     );
@@ -270,8 +270,8 @@ export function ThreeCampusScene({
     const grid = new THREE.GridHelper(
       54,
       27,
-      isDark ? 0x1e3a5f : 0x94a3b8,
-      isDark ? 0x182742 : 0xcbd5e1
+      isDark ? 0x34292d : 0xd6cbc6,
+      isDark ? 0x2a2024 : 0xe7dfdb
     );
     grid.position.y = 0.015;
     scene.add(grid);
@@ -330,14 +330,14 @@ export function ThreeCampusScene({
     // Main Gate Archway at (x: 5.5, z: 17.5)
     const gateGroup = new THREE.Group();
     gateGroup.position.set(5.5, 0, 17.5);
-    const pillarMat = new THREE.MeshStandardMaterial({ color: 0x0f2a4a });
+    const pillarMat = new THREE.MeshStandardMaterial({ color: 0x7a1f3d });
     const leftPillar = new THREE.Mesh(new THREE.BoxGeometry(0.55, 2.2, 0.55), pillarMat);
     leftPillar.position.set(-2.2, 1.1, 0);
     const rightPillar = new THREE.Mesh(new THREE.BoxGeometry(0.55, 2.2, 0.55), pillarMat);
     rightPillar.position.set(2.2, 1.1, 0);
     const archBeam = new THREE.Mesh(
       new THREE.BoxGeometry(5.1, 0.45, 0.6),
-      new THREE.MeshStandardMaterial({ color: 0x0e7c86 })
+      new THREE.MeshStandardMaterial({ color: 0xc9a227 })
     );
     archBeam.position.set(0, 2.3, 0);
     const barrierArm = new THREE.Mesh(
@@ -595,10 +595,10 @@ export function ThreeCampusScene({
   React.useEffect(() => {
     const scene = sceneRef.current;
     if (!scene) return;
-    scene.background = new THREE.Color(isDark ? 0x0b1220 : 0xeff3f8);
+    scene.background = new THREE.Color(isDark ? 0x151012 : 0xfaf7f5);
     const ground = scene.getObjectByName("campus-ground") as THREE.Mesh | undefined;
     if (ground && ground.material instanceof THREE.MeshStandardMaterial) {
-      ground.material.color.setHex(isDark ? 0x111b2e : 0xdbe5ef);
+      ground.material.color.setHex(isDark ? 0x1f181b : 0xefe8e4);
     }
   }, [isDark]);
 
@@ -904,7 +904,7 @@ export function ThreeCampusScene({
               floor.crowdLevel === "RED"
                 ? new THREE.Color(0x7f1d1d)
                 : selectedBlockId === block.id && selectedFloor === floor.floorNumber
-                ? new THREE.Color(0x0e7c86)
+                ? new THREE.Color(0xc9a227)
                 : new THREE.Color(0x000000),
             emissiveIntensity: floor.crowdLevel === "RED" ? 0.32 : 0.24,
           });
@@ -1002,7 +1002,7 @@ export function ThreeCampusScene({
         pole.position.set(0, topY + 0.95, 0);
         const flag = new THREE.Mesh(
           new THREE.BoxGeometry(1.25, 0.65, 0.08),
-          new THREE.MeshBasicMaterial({ color: 0x0e7c86 })
+          new THREE.MeshBasicMaterial({ color: 0xc9a227 })
         );
         flag.position.set(0.65, topY + 1.55, 0);
         group.add(pole, flag);
@@ -1077,14 +1077,14 @@ export function ThreeCampusScene({
             type="button"
             onClick={() => !editLayoutMode && onSelectBlock(b.id)}
             style={{ opacity: 0 }}
-            className="pointer-events-auto absolute left-0 top-0 flex items-center gap-1.5 rounded-full border border-white/25 bg-slate-900/90 px-2 py-0.5 text-[10px] font-medium text-white shadow-md backdrop-blur-xs hover:bg-slate-800 transition-opacity cursor-pointer whitespace-nowrap"
+            className="pointer-events-auto absolute left-0 top-0 flex items-center gap-1.5 rounded-full border border-white/25 bg-[#1F181B]/90 px-2 py-0.5 text-[10px] font-medium text-white shadow-md backdrop-blur-xs hover:bg-[#34292D] transition-opacity cursor-pointer whitespace-nowrap"
           >
             <span
               className="h-2 w-2 rounded-full shrink-0"
               style={{ backgroundColor: b.colorHex }}
             />
             {b.landmarkCode && (
-              <span className="font-bold text-[#2DB5C0]">{b.landmarkCode}:</span>
+              <span className="font-bold text-[#E3C04A]">{b.landmarkCode}:</span>
             )}
             <span>{b.name}</span>
             <span
@@ -1094,7 +1094,7 @@ export function ThreeCampusScene({
               {b.crowdLevel === "NO_DATA" ? "No data yet" : `${b.pctFull}%`}
             </span>
             {layers.events && b.hasEventToday && (
-              <span title="Event Today" className="text-[#2DB5C0] font-bold">
+              <span title="Event Today" className="text-[#E3C04A] font-bold">
                 ⚑
               </span>
             )}

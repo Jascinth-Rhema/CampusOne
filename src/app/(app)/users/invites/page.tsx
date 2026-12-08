@@ -471,7 +471,7 @@ export default function InvitesPage() {
                   <Copy className="h-4 w-4" />
                   Copy link
                 </Button>
-                <Button type="button" variant="teal" asChild>
+                <Button type="button" variant="gold" asChild>
                   <a
                     href={`https://wa.me/?text=${encodeURIComponent(
                       `Hi ${shareData.name}, you are invited to join CampusOne as ${shareData.roleLabel}. Complete your setup here: ${shareData.joinUrl}`

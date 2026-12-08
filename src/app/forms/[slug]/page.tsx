@@ -246,13 +246,13 @@ export default function PublicEventFormPage() {
     <div className="min-h-screen bg-background py-8 px-4">
       <div className="max-w-2xl mx-auto space-y-6">
         <div className="rounded-2xl campus-gradient p-6 text-white shadow-md">
-          <p className="text-xs font-semibold uppercase tracking-wider text-indigo-100 flex items-center gap-1.5">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#F6E9EE] flex items-center gap-1.5">
             <Sparkles className="h-3.5 w-3.5" />
             CampusOne {kind === "registration" ? "Event Registration" : "Event Feedback"}
           </p>
           <h1 className="mt-1.5 text-2xl font-bold">{event?.title}</h1>
           {event && (
-            <div className="mt-2 flex flex-wrap gap-3 text-xs text-indigo-100">
+            <div className="mt-2 flex flex-wrap gap-3 text-xs text-[#F6E9EE]">
               <span className="flex items-center gap-1">
                 <Calendar className="h-3.5 w-3.5" />
                 {event.date}
@@ -308,7 +308,7 @@ export default function PublicEventFormPage() {
                     Registrations are currently closed ({event.status}).
                   </p>
                 ) : eligibility && !eligibility.loggedIn ? (
-                  <div className="rounded-xl border border-indigo-500/30 bg-indigo-500/5 p-5 space-y-3 text-center">
+                  <div className="rounded-xl border border-[var(--primary)]/25 bg-[var(--primary-soft)]/50 p-5 space-y-3 text-center">
                     <Lock className="h-8 w-8 text-primary mx-auto" />
                     <p className="font-semibold text-sm">
                       Student Sign-In Required

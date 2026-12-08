@@ -18,7 +18,7 @@ export interface CertificateRenderInput {
 
 function hexToRgb(hex: string): [number, number, number] {
   const clean = hex.replace("#", "");
-  if (!/^[0-9a-fA-F]{6}$/.test(clean)) return [15, 42, 74];
+  if (!/^[0-9a-fA-F]{6}$/.test(clean)) return [122, 31, 61];
   return [
     parseInt(clean.slice(0, 2), 16),
     parseInt(clean.slice(2, 4), 16),
@@ -37,17 +37,17 @@ export async function renderCertificatePdfBlob(
 
   const W = doc.internal.pageSize.getWidth(); // 297
   const H = doc.internal.pageSize.getHeight(); // 210
-  const [r, g, b] = hexToRgb(input.template.themeColor || "#0F2A4A");
+  const [r, g, b] = hexToRgb(input.template.themeColor || "#7A1F3D");
 
-  // Outer frame & subtle accent background
-  doc.setFillColor(250, 250, 255);
+  // Outer frame & warm cream parchment background
+  doc.setFillColor(250, 247, 245);
   doc.rect(0, 0, W, H, "F");
 
   doc.setDrawColor(r, g, b);
   doc.setLineWidth(2.4);
   doc.rect(10, 10, W - 20, H - 20);
 
-  doc.setDrawColor(13, 148, 136);
+  doc.setDrawColor(201, 162, 39);
   doc.setLineWidth(0.7);
   doc.rect(14, 14, W - 28, H - 28);
 
@@ -169,7 +169,7 @@ export async function renderCertificatePdfBlob(
   const qrDataUrl = await QRCode.toDataURL(verifyUrl, {
     width: 240,
     margin: 1,
-    color: { dark: "#0f172a", light: "#ffffff" },
+    color: { dark: "#1f1a1d", light: "#ffffff" },
   });
   doc.addImage(qrDataUrl, "PNG", W - 46, H - 46, 26, 26);
 

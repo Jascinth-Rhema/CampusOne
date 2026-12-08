@@ -4,8 +4,8 @@
   "description": "CampusOne — SDNB Vaishnav College for Women Campus Operations Management",
   "start_url": "/",
   "display": "standalone",
-  "theme_color": "#0F2A4A",
-  "background_color": "#F4F6F9",
+  "theme_color": "#7A1F3D",
+  "background_color": "#FAF7F5",
   "icons": [
     {
       "src": "/logo-192.png",

@@ -730,7 +730,7 @@ export const events = pgTable(
         signatory2Title: "HOD",
         logoText: "CampusOne",
         sealText: "VERIFIED",
-        themeColor: "#0F2A4A",
+        themeColor: "#7A1F3D",
       }),
     createdAt: timestamp("created_at").notNull().defaultNow(),
     updatedAt: timestamp("updated_at").notNull().defaultNow(),

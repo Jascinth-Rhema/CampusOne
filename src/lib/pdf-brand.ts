@@ -40,11 +40,11 @@ export async function addCampusOnePdfHeader(
   }
   doc.setFont("helvetica", "bold");
   doc.setFontSize(14);
-  doc.setTextColor(15, 42, 74);
+  doc.setTextColor(122, 31, 61);
   doc.text(`CampusOne — ${reportTitle}`, logo ? 64 : 14, 14.5);
   doc.setFont("helvetica", "normal");
   doc.setFontSize(9);
-  doc.setTextColor(71, 85, 105);
+  doc.setTextColor(91, 82, 86);
   doc.text(
     subtitle || "SDNB Vaishnav College for Women",
     logo ? 64 : 14,

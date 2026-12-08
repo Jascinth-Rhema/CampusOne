@@ -6,11 +6,24 @@ export function Badge({
   variant = "default",
   ...props
 }: React.HTMLAttributes<HTMLSpanElement> & {
-  variant?: "default" | "green" | "red" | "amber" | "blue" | "outline" | "secondary";
+  variant?:
+    | "default"
+    | "gold"
+    | "maroon"
+    | "green"
+    | "red"
+    | "amber"
+    | "blue"
+    | "outline"
+    | "secondary";
 }) {
   const styles: Record<string, string> = {
     default:
-      "bg-[var(--info-soft)] text-[var(--info)] border-[var(--info)]/25",
+      "bg-[var(--accent)] text-[#1F1A1D] border-[var(--accent-hover)]",
+    gold:
+      "bg-[var(--accent)] text-[#1F1A1D] border-[var(--accent-hover)]",
+    maroon:
+      "bg-[var(--primary-soft)] text-[var(--primary)] border-[var(--primary)]/25",
     green:
       "bg-[var(--success-soft)] text-[var(--success)] border-[var(--success)]/25",
     red:

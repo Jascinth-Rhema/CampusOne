@@ -27,7 +27,7 @@ export const ROLE_META: Record<
     shortLabel: "Super Admin",
     level: 8,
     badgeClass:
-      "bg-slate-900 text-white border-slate-700 dark:bg-sky-950/70 dark:text-sky-200 dark:border-sky-800",
+      "bg-[#7A1F3D] text-white border-[#5F1830] dark:bg-[#E58AA6] dark:text-[#151012] dark:border-[#E58AA6]",
     needsDepartment: false,
     description: "Full system control, users, master data, imports, settings & all reports",
   },
@@ -36,7 +36,7 @@ export const ROLE_META: Record<
     shortLabel: "Campus Admin",
     level: 7,
     badgeClass:
-      "bg-sky-100 text-sky-900 border-sky-200 dark:bg-sky-950/60 dark:text-sky-300 dark:border-sky-800",
+      "bg-[#FBF5DD] text-[#1F1A1D] border-[#C9A227] dark:bg-[#E3C04A]/20 dark:text-[#E3C04A] dark:border-[#E3C04A]/40",
     needsDepartment: false,
     description: "Monitor all modules, approve requests, all reports & imports",
   },
@@ -45,7 +45,7 @@ export const ROLE_META: Record<
     shortLabel: "HOD",
     level: 6,
     badgeClass:
-      "bg-teal-100 text-teal-800 border-teal-200 dark:bg-teal-950/60 dark:text-teal-300 dark:border-teal-800",
+      "bg-[#F6E9EE] text-[#7A1F3D] border-[#7A1F3D]/30 dark:bg-[#E58AA6]/15 dark:text-[#E58AA6] dark:border-[#E58AA6]/35",
     needsDepartment: true,
     description: "Department monitoring, approvals (halls, events, gate passes) & repeat-latecomer alerts",
   },
@@ -63,7 +63,7 @@ export const ROLE_META: Record<
     shortLabel: "Coordinator",
     level: 4,
     badgeClass:
-      "bg-purple-100 text-purple-800 border-purple-200 dark:bg-purple-950/60 dark:text-purple-300 dark:border-purple-800",
+      "bg-[#FBF5DD] text-[#1F1A1D] border-[#C9A227]/60 dark:bg-[#E3C04A]/18 dark:text-[#F3EDEF] dark:border-[#E3C04A]/40",
     needsDepartment: false,
     description: "Manage events, registrations, QR attendance, feedback & certificates",
   },

@@ -13,12 +13,12 @@ const buttonVariants = cva(
         destructive:
           "bg-[var(--destructive)] text-[var(--destructive-foreground)] shadow-xs hover:opacity-90",
         outline:
-          "border border-border bg-card text-foreground hover:bg-secondary",
+          "border border-border bg-card text-foreground hover:bg-[var(--primary-soft)] hover:text-[var(--primary)]",
         secondary:
-          "bg-secondary text-secondary-foreground hover:bg-secondary/80",
-        ghost: "hover:bg-secondary hover:text-foreground",
+          "border border-[var(--primary)] bg-transparent text-[var(--primary)] hover:bg-[var(--primary-soft)]",
+        ghost: "hover:bg-[var(--primary-soft)] hover:text-[var(--primary)]",
         link: "text-primary underline-offset-4 hover:underline",
-        teal: "bg-[var(--accent)] text-[var(--accent-foreground)] shadow-xs hover:bg-[var(--accent-hover)]",
+        gold: "bg-[var(--accent)] text-[#1F1A1D] font-semibold shadow-xs hover:bg-[var(--accent-hover)]",
       },
       size: {
         default: "h-10 px-4 py-2",

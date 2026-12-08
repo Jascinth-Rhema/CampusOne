@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" width="320" height="64" fill="none">
-  <rect x="2" y="4" width="56" height="56" rx="13" fill="#0F2A4A" stroke="#2DB5C0" stroke-width="2.5"/>
-  <path d="M14 40L21.5 21.5L29.5 33L37.5 19.5L45.5 40" stroke="#2DB5C0" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="2" y="4" width="56" height="56" rx="13" fill="#5F1830" stroke="#E3C04A" stroke-width="2.5"/>
+  <path d="M14 40L21.5 21.5L29.5 33L37.5 19.5L45.5 40" stroke="#E3C04A" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="18" y="43.5" width="24" height="3.2" rx="1.6" fill="#FFFFFF"/>
   <circle cx="37.5" cy="19.5" r="3.2" fill="#FFFFFF"/>
-  <text x="72" y="33" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" letter-spacing="-0.4">Campus<tspan fill="#2DB5C0">One</tspan></text>
-  <text x="72" y="49" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" font-weight="500" fill="#CBD5E1" letter-spacing="0.2">SDNB Vaishnav College for Women</text>
+  <text x="72" y="33" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" letter-spacing="-0.4">Campus<tspan fill="#E3C04A">One</tspan></text>
+  <text x="72" y="49" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" font-weight="500" fill="#F6E9EE" letter-spacing="0.2">SDNB Vaishnav College for Women</text>
 </svg>

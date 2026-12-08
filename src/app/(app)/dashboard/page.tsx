@@ -238,8 +238,8 @@ export default function DashboardPage() {
 
   return (
     <div className="space-y-6">
-      {/* Greeting Banner — Institutional Solid Navy */}
-      <div className="rounded-xl bg-[#0F2A4A] border border-[#1E3A5F] px-5 py-4 text-white shadow-xs">
+      {/* Greeting Banner — Solid Maroon */}
+      <div className="rounded-xl bg-[var(--banner)] border border-[var(--banner-border)] px-5 py-4 text-white shadow-xs">
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
           <div>
             <div className="flex flex-wrap items-center gap-2">
@@ -247,7 +247,7 @@ export default function DashboardPage() {
                 {roleMeta.label}
               </span>
               {me.departmentName && (
-                <span className="rounded-md bg-[#0E7C86] px-2.5 py-0.5 text-xs font-medium text-white">
+                <span className="rounded-md bg-[var(--accent)] px-2.5 py-0.5 text-xs font-semibold text-[#1F1A1D]">
                   Dept: {me.departmentName}
                 </span>
               )}
@@ -255,14 +255,14 @@ export default function DashboardPage() {
             <h1 className="mt-1.5 text-xl sm:text-2xl font-semibold tracking-tight">
               {getGreeting()}, {me.name}
             </h1>
-            <p className="mt-0.5 text-xs sm:text-sm text-slate-300 max-w-2xl">
+            <p className="mt-0.5 text-xs sm:text-sm text-[#F6E9EE] max-w-2xl">
               {roleMeta.description}
             </p>
           </div>
           {quickActions[0] && (
             <Button
               asChild
-              variant="teal"
+              variant="gold"
               className="shrink-0"
             >
               <Link href={quickActions[0].href}>
@@ -356,7 +356,7 @@ export default function DashboardPage() {
                   <Legend wrapperStyle={{ fontSize: "12px" }} />
                   <Bar
                     dataKey="users"
-                    fill="var(--chart-teal)"
+                    fill="var(--chart-primary)"
                     radius={[6, 6, 0, 0]}
                     name="Active Accounts"
                   />

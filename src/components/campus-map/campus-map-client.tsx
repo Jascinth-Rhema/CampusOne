@@ -419,7 +419,7 @@ export function CampusMapClient({
               </Button>
               <Button
                 type="button"
-                variant="teal"
+                variant="gold"
                 size="sm"
                 onClick={() => {
                   setEditLayoutMode(true);
@@ -497,7 +497,7 @@ export function CampusMapClient({
             </Button>
             <Button
               type="button"
-              variant="teal"
+              variant="gold"
               size="sm"
               disabled={savingLayout}
               onClick={saveLayoutPositions}
@@ -772,7 +772,7 @@ export function CampusMapClient({
                         : `${selectedBlock.occupancyCount} / ${selectedBlock.capacity} (${selectedBlock.pctFull}% • ${crowdLabelText(selectedBlock.crowdLevel)})`}
                     </CardDescription>
                     {selectedBlock.mappedAliases.length > 0 && (
-                      <p className="text-[11px] text-[var(--accent)] mt-0.5">
+                      <p className="text-[11px] text-[var(--primary)] font-medium mt-0.5">
                         Linked blocks: {selectedBlock.mappedAliases.join(", ")}
                       </p>
                     )}
@@ -834,9 +834,9 @@ export function CampusMapClient({
                 )}
 
                 {layerEvents && selectedBlock.eventsToday.length > 0 && (
-                  <div className="rounded-lg border border-[var(--accent)]/30 bg-[var(--accent)]/10 p-2.5 space-y-1">
-                    <p className="font-semibold flex items-center gap-1.5 text-[var(--accent)]">
-                      <Flag className="h-3.5 w-3.5" />
+                  <div className="rounded-lg border border-[var(--accent)]/40 bg-[var(--accent-soft)] p-2.5 space-y-1">
+                    <p className="font-semibold flex items-center gap-1.5 text-[#1F1A1D] dark:text-[#F3EDEF]">
+                      <Flag className="h-3.5 w-3.5 text-[var(--accent)]" />
                       Events Today ({selectedBlock.eventsToday.length})
                     </p>
                     {selectedBlock.eventsToday.map((ev) => (

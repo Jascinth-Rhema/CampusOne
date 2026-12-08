@@ -527,7 +527,7 @@ export async function PATCH(
           signatory2Title: String(tpl.signatory2Title || "HOD"),
           logoText: String(tpl.logoText || "CampusOne"),
           sealText: String(tpl.sealText || "VERIFIED"),
-          themeColor: String(tpl.themeColor || "#0F2A4A"),
+          themeColor: String(tpl.themeColor || "#7A1F3D"),
         },
         updatedAt: new Date(),
       })

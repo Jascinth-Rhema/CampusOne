@@ -257,18 +257,18 @@ export function AppShell({
         className={cn(
           "group flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors border-l-[3px]",
           active
-            ? "border-[#2DB5C0] bg-[var(--sidebar-hover)] text-white font-semibold"
-            : "border-transparent text-slate-300 hover:bg-[var(--sidebar-hover)]/70 hover:text-white",
+            ? "border-[var(--accent)] bg-[var(--sidebar-hover)] text-white font-semibold"
+            : "border-transparent text-[var(--sidebar-muted)] hover:bg-[var(--sidebar-hover)]/75 hover:text-white",
           collapsed && !isMobile && "justify-center px-2 border-l-0"
         )}
         title={collapsed ? item.label : undefined}
       >
-        <Icon
-          className={cn(
-            "h-4 w-4 shrink-0",
-            active ? "text-[#2DB5C0]" : "text-slate-300 group-hover:text-white"
-          )}
-        />
+          <Icon
+            className={cn(
+              "h-4 w-4 shrink-0",
+              active ? "text-[var(--accent)]" : "text-[var(--sidebar-muted)] group-hover:text-white"
+            )}
+          />
         {(!collapsed || isMobile) && (
           <span className="truncate flex-1">{item.label}</span>
         )}
@@ -319,7 +319,7 @@ export function AppShell({
           <button
             type="button"
             onClick={() => setCollapsed((c) => !c)}
-            className="rounded-lg p-1.5 text-slate-300 hover:bg-[var(--sidebar-hover)] hover:text-white cursor-pointer"
+            className="rounded-lg p-1.5 text-[var(--sidebar-muted)] hover:bg-[var(--sidebar-hover)] hover:text-white cursor-pointer"
             aria-label="Toggle sidebar"
           >
             {collapsed ? (
@@ -577,7 +577,7 @@ export function AppShell({
                   type="button"
                   className="flex items-center gap-2 rounded-xl border border-border bg-background px-2 py-1.5 hover:bg-secondary transition-colors cursor-pointer"
                 >
-                  <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#0F2A4A] text-xs font-semibold text-white">
+                  <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-[var(--primary)] text-xs font-semibold text-[var(--primary-foreground)]">
                     {initials}
                   </div>
                   <div className="hidden sm:block text-left">

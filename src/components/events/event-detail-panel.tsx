@@ -176,7 +176,7 @@ export function EventDetailPanel({
     signatory2Title: "HOD",
     logoText: "CampusOne",
     sealText: "VERIFIED",
-    themeColor: "#0F2A4A",
+    themeColor: "#7A1F3D",
   });
   const [generatingCerts, setGeneratingCerts] = React.useState(false);
   const [zipLoading, setZipLoading] = React.useState(false);
@@ -412,7 +412,7 @@ export function EventDetailPanel({
         r.attendanceStatus,
       ]),
       styles: { fontSize: 8 },
-      headStyles: { fillColor: [15, 42, 74] },
+      headStyles: { fillColor: [122, 31, 61] },
     });
     doc.save(`${detail.event.title.replace(/\s+/g, "-")}-attendance.pdf`);
   }

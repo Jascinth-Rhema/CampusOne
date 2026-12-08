@@ -32,10 +32,10 @@ interface ExamSeatingChartRow {
 }
 
 const DEPT_COLORS = [
-  "bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border-indigo-500/30",
-  "bg-teal-500/15 text-teal-700 dark:text-teal-300 border-teal-500/30",
-  "bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30",
-  "bg-purple-500/15 text-purple-700 dark:text-purple-300 border-purple-500/30",
+  "bg-[#F6E9EE] text-[#7A1F3D] border-[#7A1F3D]/30 dark:bg-[#E58AA6]/15 dark:text-[#E58AA6] dark:border-[#E58AA6]/35",
+  "bg-[#FBF5DD] text-[#1F1A1D] border-[#C9A227]/60 dark:bg-[#E3C04A]/20 dark:text-[#E3C04A] dark:border-[#E3C04A]/40",
+  "bg-stone-200/70 text-stone-800 border-stone-300 dark:bg-stone-800 dark:text-stone-200 dark:border-stone-700",
+  "bg-emerald-500/15 text-emerald-800 dark:text-emerald-300 border-emerald-500/30",
 ];
 
 export function ExamSeatingPanel() {
@@ -148,7 +148,7 @@ export function ExamSeatingPanel() {
       head: [head],
       body: rows,
       styles: { fontSize: 8, cellPadding: 3 },
-      headStyles: { fillColor: [15, 42, 74] },
+      headStyles: { fillColor: [122, 31, 61] },
     });
     doc.save(`exam-seating-${chart.roomName.replace(/\s+/g, "-")}.pdf`);
     toast.success("Downloaded seating chart PDF");

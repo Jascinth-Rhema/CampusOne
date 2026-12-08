@@ -174,7 +174,7 @@ export function QrScannerDialog({
                   className="h-full w-full object-cover"
                 />
                 <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
-                  <div className="h-36 w-36 rounded-2xl border-2 border-teal-400/80 shadow-[0_0_0_9999px_rgba(0,0,0,0.28)]" />
+                  <div className="h-36 w-36 rounded-2xl border-2 border-[#E3C04A]/90 shadow-[0_0_0_9999px_rgba(0,0,0,0.28)]" />
                 </div>
                 {!detectorSupported && (
                   <div className="absolute bottom-2 left-2 right-2 rounded-lg bg-black/75 px-3 py-1.5 text-[11px] text-amber-200 flex items-center gap-1.5">

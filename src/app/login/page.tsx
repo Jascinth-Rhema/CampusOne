@@ -76,8 +76,8 @@ export default function LoginPage() {
 
   return (
     <div className="min-h-screen grid lg:grid-cols-2 bg-background">
-      {/* Left Split Screen Institutional Navy Brand Panel */}
-      <div className="relative hidden lg:flex flex-col justify-between p-12 text-white overflow-hidden bg-[#0F2A4A] border-r border-[#1E3A5F]">
+      {/* Left Split Screen Solid Maroon Brand Panel */}
+      <div className="relative hidden lg:flex flex-col justify-between p-12 text-white overflow-hidden bg-[var(--banner)] border-r border-[var(--banner-border)]">
         <div className="relative z-10 flex items-center gap-3">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
@@ -108,9 +108,9 @@ export default function LoginPage() {
             ].map((item) => (
               <div
                 key={item.text}
-                className="flex items-center gap-2.5 rounded-lg bg-[#173A63] border border-[#244D7D] px-3.5 py-2.5 text-sm"
+                className="flex items-center gap-2.5 rounded-lg bg-white/10 border border-white/15 px-3.5 py-2.5 text-sm"
               >
-                <item.icon className="h-4 w-4 text-[#2DB5C0] shrink-0" />
+                <item.icon className="h-4 w-4 text-[#E3C04A] shrink-0" />
                 <span className="truncate">{item.text}</span>
               </div>
             ))}

@@ -167,7 +167,7 @@ export default function GatePassReportsPage() {
                   <XAxis dataKey="date" tick={{ fontSize: 11 }} />
                   <YAxis allowDecimals={false} />
                   <Tooltip />
-                  <Bar dataKey="count" fill="var(--chart-navy)" radius={[6, 6, 0, 0]} />
+                  <Bar dataKey="count" fill="var(--chart-primary)" radius={[6, 6, 0, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             )}
@@ -190,7 +190,7 @@ export default function GatePassReportsPage() {
                   <XAxis dataKey="department" tick={{ fontSize: 11 }} />
                   <YAxis allowDecimals={false} />
                   <Tooltip />
-                  <Bar dataKey="count" fill="var(--chart-teal)" radius={[6, 6, 0, 0]} />
+                  <Bar dataKey="count" fill="var(--chart-accent)" radius={[6, 6, 0, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             )}
@@ -213,7 +213,7 @@ export default function GatePassReportsPage() {
                   <XAxis dataKey="type" tick={{ fontSize: 11 }} />
                   <YAxis allowDecimals={false} />
                   <Tooltip />
-                  <Bar dataKey="count" fill="var(--chart-amber)" radius={[6, 6, 0, 0]} />
+                  <Bar dataKey="count" fill="var(--chart-slate)" radius={[6, 6, 0, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             )}

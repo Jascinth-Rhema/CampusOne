@@ -136,7 +136,7 @@ export default function MyGatePassesPage() {
       <GatePassNav role={role} />
 
       {/* Privacy & Location Sharing Consent Prompt */}
-      <Card className="border-indigo-500/30 bg-indigo-50/30 dark:bg-indigo-950/15">
+      <Card className="border-[var(--primary)]/25 bg-[var(--primary-soft)]/50">
         <CardContent className="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div className="flex items-start gap-3">
             <div className="h-9 w-9 rounded-xl campus-gradient-soft flex items-center justify-center text-primary shrink-0 mt-0.5">
